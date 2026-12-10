@@ -173,16 +173,16 @@
     },
     {
       "id": 10,
-      "titulo": "Notebook Gamer Dell G3 3579 | i5 8ª Geração",
-      "marca": "Dell",
-      "modelo": "Gamer G3",
-      "processador": " Intel Core i5-8300H",
-      "memoria": "16GB",
+      "titulo": "Notebook Gamer Avell A60 MUV | Core i7 9ª | 32GB",
+      "marca": "Avell",
+      "modelo": " Avell A60 MUV",
+      "processador": " Intel Core i7-9750H – 9ª geração ",
+      "memoria": "32GB",
       "armazenamento": "1TB",
-      "placaVideo": "NVIDIA GeForce GTX 1050 4GB dedicada",
-      "tela": "15.6” Full HD",
-      "preco": 3090.00,
-      "descricao": "Bateria com autonomia média de 4h Windows 11 pro ativado Acompanha carregador",
+      "placaVideo": "NVIDIA GTX 1660 Ti 6GB",
+      "tela": "15.6” 144hz",
+      "preco": 4290.00,
+      "descricao": "Bateria com95% de saúde Windows 11 pro ativado Acompanha carregador",
       "estado": "Ótimo",
       "imagens": [
         "/images/notebook10-1.jpeg",
@@ -209,18 +209,18 @@
         "/images/notebook11-3.jpeg"
       ]
     },
-     {
+    {
       "id": 12,
-      "titulo": "Notebook Lenovo | Intel Core i5-3230M | 8GB",
-      "marca": "Lenovo",
-      "modelo": "Lenovo i5",
-      "processador": "Intel Core i5-3230M ",
+      "titulo": "Notebook Dell Latitude 5290 | Core i5 7ª Geração | 8GB",
+      "marca": "Dell",
+      "modelo": "Latitude 5290",
+      "processador": "Intel Core i5-7300U – 7ª geração",
       "memoria": "8GB",
-      "armazenamento": "128GB",
+      "armazenamento": "256GB",
       "placaVideo": "Integrada",
-      "tela": "14",
-      "preco": 1090.00,
-      "descricao": "Bateria com autonomia média de 2h Windows 10 pro ativado Acompanha carregador",
+      "tela": "12.5",
+      "preco": 1740.00,
+      "descricao": "Bateria com autonomia média de 4h Windows 11 pro ativado Acompanha carregador",
       "estado": "Ótimo",
       "imagens": [
         "/images/notebook12-1.jpeg",
@@ -321,25 +321,6 @@
         "/images/notebook17-1.jpeg",
         "/images/notebook17-2.jpeg",
         "/images/notebook17-3.jpeg"
-      ]
-    },
-    {
-      "id": 18,
-      "titulo": "Notebook Lenovo Ideapad | Intel Core i3 10 ger",
-      "marca": "Lenovo",
-      "modelo": "Ideapad",
-      "processador": "Intel Core i3-10110U 10ª geração",
-      "memoria": "8GB",
-      "armazenamento": "256GB",
-      "placaVideo": "Integrada",
-      "tela": "15.6 polegadas FHD",
-      "preco": 1990.00,
-      "descricao": "Ideal para estudos, trabalho, home office, reuniões online e tarefas do dia a dia.",
-      "estado": "Ótimo",
-      "imagens": [
-        "/images/notebook18-1.jpeg",
-        "/images/notebook18-2.jpeg",
-        "/images/notebook18-3.jpeg"
       ]
     },
     {
