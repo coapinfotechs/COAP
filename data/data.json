@@ -77,6 +77,25 @@
       ]
     },
     {
+      "id": 5,
+      "titulo": "Notebook Gamer Acer Nitro 5 AN515-43 | Ryzen 5 3550H | 16GB RAM",
+      "marca": "Acer",
+      "modelo": "Nitro 5 AN515-43",
+      "processador": "AMD Ryzen 5 3550H",
+      "memoria": "6GB",
+      "armazenamento": "SSD 256GB + HD 500GB",
+      "placaVideo": "NVIDIA GTX 1650 4GB",
+      "tela": "15,6 FULL HD",
+      "preco": 3390.00,
+      "descricao": "Bateria com autonomia média de 3h Windows 11 pro ativado Office ativado Acompanha carregador",
+      "estado": "Ótimo",
+      "imagens": [
+        "/images/notebook5-1.jpeg",
+        "/images/notebook5-2.jpeg",
+        "/images/notebook5-3.jpeg"
+      ]
+    },
+    {
       "id": 6,
       "titulo": " Notebook HP 240 G6 | i3 6ª Geração | 8GB",
       "marca": "HP",
@@ -302,6 +321,25 @@
         "/images/notebook17-1.jpeg",
         "/images/notebook17-2.jpeg",
         "/images/notebook17-3.jpeg"
+      ]
+    },
+     {
+      "id": 18,
+      "titulo": "Notebook Dell Vostro 3480 | Core i5 8ª Geração | 8GB",
+      "marca": "Dell",
+      "modelo": "Vostro 3480",
+      "processador": "Intel Core i5-8265U 8ª geração",
+      "memoria": "8GB",
+      "armazenamento": "256GB",
+      "placaVideo": "Integrada",
+      "tela": "Tela 14",
+      "preco": 1890.00,
+      "descricao": "Bateria com autonomia média de 3h Windows 11 pro ativado Acompanha carregador",
+      "estado": "Ótimo",
+      "imagens": [
+        "/images/notebook18-1.jpeg",
+        "/images/notebook18-2.jpeg",
+        "/images/notebook18-3.jpeg"
       ]
     },
     {
