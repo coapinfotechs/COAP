@@ -399,6 +399,25 @@
         "/images/notebook21-3.jpeg"
       ]
     },
+      {
+      "id": 22,
+      "titulo": "Notebook Dell Inspiron 14-3467 | Core i5 7ª Geração | 8GB",
+      "marca": "Dell",
+      "modelo": "Inspiron 14-3467",
+      "processador": "Intel Core i5-7200U – 7ª geração",
+      "memoria": "8GB",
+      "armazenamento": "256GB SSD",
+      "placaVideo": "Integrada",
+      "tela": "14",
+      "preco": 1740.00,
+      "descricao": "Bateria com autonomia média de 3h Windows 10 pro ativado Pacote office ativado Acompanha carregador",
+      "estado": "Ótimo",
+      "imagens": [
+        "/images/notebook22-1.jpeg",
+        "/images/notebook22-2.jpeg",
+        "/images/notebook22-3.jpeg"
+      ]
+    },
     {
       "id": 24,
       "titulo": "Notebook Dell Latitude 3420 | Intel Core i5-1135G7 | 16GB",
