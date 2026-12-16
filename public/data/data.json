@@ -418,6 +418,25 @@
         "/images/notebook22-3.jpeg"
       ]
     },
+         {
+      "id": 23,
+      "titulo": "Notebook Dell Vostro 3481 | Core i3 8ª Geração | 8GB",
+      "marca": "Dell",
+      "modelo": "Vostro 3481",
+      "processador": "Intel Core i3-8130U 8ª geração",
+      "memoria": "8GB",
+      "armazenamento": "128GB SSD",
+      "placaVideo": "Integrada",
+      "tela": "14",
+      "preco": 1590.00,
+      "descricao": "Bateria com autonomia média de 4h Windows 11 pro ativado Pacote office ativado Acompanha carregador",
+      "estado": "Ótimo",
+      "imagens": [
+        "/images/notebook23-1.jpeg",
+        "/images/notebook23-2.jpeg",
+        "/images/notebook23-3.jpeg"
+      ]
+    },
     {
       "id": 24,
       "titulo": "Notebook Dell Latitude 3420 | Intel Core i5-1135G7 | 16GB",
@@ -454,6 +473,25 @@
         "/images/notebook25-1.jpeg",
         "/images/notebook25-2.jpeg",
         "/images/notebook25-3.jpeg"
+      ]
+    },
+    {
+      "id": 26,
+      "titulo": "Notebook Dell Latitude 3470 | Core i5 6ª Geração | 8GB",
+      "marca": "Dell",
+      "modelo": "Latitude 3470",
+      "processador": "Intel Core i5-6200U 6ª geração",
+      "memoria": "8GB",
+      "armazenamento": "256GB SSD",
+      "placaVideo": "Integrada",
+      "tela": "14",
+      "preco": 1640.00,
+      "descricao": "Bateria com autonomia média 3h Windows 10 pro ativado Pacote office ativado Acompanha carregador",
+      "estado": "Ótimo",
+      "imagens": [
+        "/images/notebook26-1.jpeg",
+        "/images/notebook26-2.jpeg",
+        "/images/notebook26-3.jpeg"
       ]
     }
     ],
